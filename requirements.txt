@@ -1,0 +1,4 @@
+acp-sdk
+crewai
+crewai_tools
+python-dotenv
